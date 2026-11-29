@@ -5,6 +5,7 @@
 <img width="2855" height="1632" alt="image" src="https://github.com/user-attachments/assets/99b6d0cc-5709-4ca2-a0f8-74f1d54a24b8" />
 <img width="2918" height="1039" alt="image" src="https://github.com/user-attachments/assets/316879fe-e8e8-449b-af04-99e431eb002d" />
 <img width="2848" height="1635" alt="image" src="https://github.com/user-attachments/assets/17552e0e-b2ee-48de-8928-306257521107" />
+<img width="2899" height="1670" alt="Screenshot 2026-11-29 224646" src="https://github.com/user-attachments/assets/dba04bde-bf57-43a3-9ece-c164d393da63" />
 
 
 ## What it does
