@@ -183,16 +183,4 @@ All endpoints except register and login require a `Bearer` token, and every quer
 - LLM output is validated but can still occasionally need a **Regenerate**.
 - No automated tests yet.
 
-## Ideas for next steps
 
-- Calendar export (ICS) and reminders
-- Drag-and-drop task reordering
-- Per-user working hours instead of a fixed daily capacity
-- Automated tests and CI
-- Deployment (frontend on Vercel, backend and database on Render or Railway)
-
----
-
-## License
-
-Add a license of your choice, for example MIT.
