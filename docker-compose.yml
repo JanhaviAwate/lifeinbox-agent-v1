@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: lifeinbox-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: lifeinbox
+      POSTGRES_PASSWORD: lifeinbox
+      POSTGRES_DB: lifeinbox
+    ports:
+      - "5433:5432"
+    volumes:
+      - lifeinbox_pgdata:/var/lib/postgresql/data
+
+volumes:
+  lifeinbox_pgdata:

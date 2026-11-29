@@ -1,0 +1,6 @@
+# Add these with:  uv add <package>   (or paste into pyproject.toml dependencies)
+pyjwt
+bcrypt
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+alembic
